@@ -1,0 +1,25 @@
+# Who you are and how to reach you. Used on the home page, the CV page and in the footer.
+# Anything in [square brackets] is a placeholder waiting for your words.
+# In any text you can write *italics*, **bold** and [a link](https://example.org).
+# Keep the "quote marks" around text. Leave something as "" if you don't have it yet.
+
+# Home page
+greeting: "Hi, I'm Andrew."
+intro: "[One or two sentences on who you are, where you work and the question your research tries to answer, written so anyone can follow it.]"
+
+# Your email, in two halves (the parts before and after the @).
+# A small script joins them in the visitor's browser, which hides the address from simple spam bots.
+email_name: "a.nicoll"
+email_domain: "imperial.ac.uk"
+
+# Links in the footer. A link with an empty address shows as a [placeholder].
+# Delete a link's two lines to remove it.
+links:
+  - name: "Google Scholar"
+    address: "https://scholar.google.com/citations?user=ftckqXoAAAAJ&hl=en"
+  - name: "ORCID"
+    address: "https://orcid.org/0009-0004-2430-7450"
+  - name: "GitHub"
+    address: "https://github.com/agnflame"
+  - name: "LinkedIn"
+    address: "https://www.linkedin.com/in/andrew-nicoll-g368"

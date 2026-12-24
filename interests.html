@@ -1,0 +1,18 @@
+---
+layout: section
+tab: interests
+title: Interests
+permalink: /interests/
+picture: /assets/img/icons/interests.png
+picture_width: 112
+picture_height: 112
+---
+<div class="cards">
+  {%- for item in site.data.interests.list %}
+  <section class="interest box">
+    <div class="interest-picture"><img src="{{ '/assets/img/icons/' | append: item.picture | relative_url }}" alt="" width="64"></div>
+    <h2>{{ item.title }}</h2>
+    <p>{{ item.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+  </section>
+  {%- endfor %}
+</div>

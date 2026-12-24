@@ -1,0 +1,19 @@
+---
+layout: section
+tab: research
+title: Research
+permalink: /research/
+picture: /assets/img/art/dna.png
+picture_width: 72
+picture_height: 136
+---
+{%- for theme in site.data.research.themes %}
+<article class="theme box">
+  <div class="theme-picture"><img src="{{ '/assets/img/art/' | append: theme.picture | relative_url }}" alt="{{ theme.picture_description | escape }}" width="864" height="336"></div>
+  <div class="theme-text">
+    <h2>{{ theme.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</h2>
+    <p>{{ theme.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+    <p>Methods: {{ theme.methods }}</p>
+  </div>
+</article>
+{%- endfor %}

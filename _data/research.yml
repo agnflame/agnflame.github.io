@@ -1,0 +1,23 @@
+# The Research page. Each theme starts with a dash; copy a whole block to add another.
+# Pictures are in assets/img/art: cells.png, pattern.png, network.png.
+
+intro: "[One sentence that ties your research together.]"
+
+themes:
+  - title: "[Research theme one]"
+    text: "[Two or three plain-English sentences: the question, how you tackle it, and what you have found.]"
+    methods: "[method], [method]"
+    picture: "cells.png"
+    picture_description: "Pixel art of tightly packed cells"
+
+  - title: "[Research theme two]"
+    text: "[Two or three plain-English sentences: the question, how you tackle it, and what you have found.]"
+    methods: "[method], [method]"
+    picture: "pattern.png"
+    picture_description: "Pixel art of a maze-like reaction-diffusion pattern"
+
+  - title: "[Research theme three]"
+    text: "[Two or three plain-English sentences: the question, how you tackle it, and what you have found.]"
+    methods: "[method], [method]"
+    picture: "network.png"
+    picture_description: "Pixel art of a network of connected points on a grid"

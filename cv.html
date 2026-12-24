@@ -1,0 +1,37 @@
+---
+layout: section
+tab: cv
+title: CV
+permalink: /cv/
+picture: /assets/img/icons/cv.png
+picture_width: 112
+picture_height: 112
+---
+{%- assign cv = site.data.cv -%}
+<div class="cv-top">
+  <div class="photo box">
+    {%- if cv.photo != "" -%}
+    <img src="{{ '/files/' | append: cv.photo | relative_url }}" alt="Portrait of {{ site.title | escape }}">
+    {%- else -%}
+    [Your photo]
+    {%- endif -%}
+  </div>
+  <div class="cv-about">
+    <p>{{ cv.about | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+    {% if cv.pdf != "" -%}
+    <a class="button interests" href="{{ '/files/' | append: cv.pdf | relative_url }}" download>Download CV (PDF)</a>
+    {%- endif %}
+  </div>
+</div>
+<div class="cv-lists">
+  {%- for section in cv.sections %}
+  <section>
+    <h2>{{ section.heading }}</h2>
+    <ul>
+      {%- for item in section.items %}
+      <li><strong>{{ item.title }}</strong>{% if item.detail %}<br>{{ item.detail | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% endif %}</li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endfor %}
+</div>

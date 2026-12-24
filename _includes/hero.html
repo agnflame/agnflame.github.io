@@ -1,0 +1,66 @@
+{%- comment -%}
+  The animated banner on the home page. Each <img> is one piece of pixel art.
+  --x is its distance from the centre of the banner, top is its distance from the top.
+  The class sets how it moves (see "Hero" in assets/css/site.css).
+{%- endcomment -%}
+{%- assign hero = "/assets/img/hero" | relative_url -%}
+<div class="hero" role="img" aria-label="Pixel art of a drop of solution: DNA double helices, strands of RNA, folded proteins, a promoter box with an arrow, small network diagrams, DNA letters, maths symbols and 1s and 0s floating in blue-green water">
+  <div class="layer water"></div>
+  <div class="layer far"></div>
+  <div class="layer bubbles"></div>
+  <div class="trace trace1"></div>
+  <div class="trace trace2"></div>
+  <div class="trace trace3"></div>
+  <div class="trace trace4"></div>
+  <div class="trace trace5"></div>
+  <div class="trace trace6"></div>
+  <img class="run3" src="{{ hero }}/long3.png" alt="" width="1665" height="918" style="--x:-352px;top:-209px;animation-delay:-0s">
+  <img class="run1" src="{{ hero }}/long1.png" alt="" width="3534" height="831" style="--x:-1767px;top:-312px;animation-delay:-7s">
+  <img class="run2" src="{{ hero }}/long2.png" alt="" width="3954" height="447" style="--x:-1862px;top:74px;animation-delay:-29s">
+  <img class="roam3" src="{{ hero }}/prot4.png" alt="" width="123" height="69" style="--x:-480px;top:19px;animation-delay:-10s">
+  <img class="roam" src="{{ hero }}/prot2.png" alt="" width="81" height="75" style="--x:78px;top:118px;animation-delay:-6s">
+  <img class="roam2" src="{{ hero }}/prot5.png" alt="" width="75" height="66" style="--x:306px;top:204px;animation-delay:-2s">
+  <img class="roam2" src="{{ hero }}/prot7.png" alt="" width="66" height="51" style="--x:519px;top:239px;animation-delay:-9s">
+  <img class="roam3" src="{{ hero }}/prot1.png" alt="" width="108" height="132" style="--x:-532px;top:264px;animation-delay:-5s">
+  <img class="roam2" src="{{ hero }}/prot3.png" alt="" width="72" height="60" style="--x:-154px;top:316px;animation-delay:-1s">
+  <img class="roam" src="{{ hero }}/prot8.png" alt="" width="69" height="63" style="--x:-342px;top:153px;animation-delay:-8s">
+  <img class="roam3" src="{{ hero }}/prot6.png" alt="" width="81" height="111" style="--x:580px;top:369px;animation-delay:-4s">
+  <img class="roam" src="{{ hero }}/prot3.png" alt="" width="72" height="60" style="--x:-934px;top:20px;animation-delay:-0s">
+  <img class="roam" src="{{ hero }}/prot5.png" alt="" width="75" height="66" style="--x:-894px;top:349px;animation-delay:-7s">
+  <img class="roam3" src="{{ hero }}/prot1.png" alt="" width="108" height="132" style="--x:698px;top:205px;animation-delay:-3s">
+  <img class="roam2" src="{{ hero }}/prot8.png" alt="" width="69" height="63" style="--x:1013px;top:63px;animation-delay:-10s">
+  <img class="roam" src="{{ hero }}/prot2.png" alt="" width="81" height="75" style="--x:1188px;top:276px;animation-delay:-6s">
+  <img class="slow" src="{{ hero }}/s_b0110.png" alt="" width="90" height="27" style="--x:-614px;top:24px;animation-delay:-2s">
+  <img class="slow" src="{{ hero }}/s_tog.png" alt="" width="120" height="45" style="--x:-606px;top:83px;animation-delay:-9s">
+  <img class="slow" src="{{ hero }}/s_q1.png" alt="" width="126" height="27" style="--x:-460px;top:108px;animation-delay:-5s">
+  <img class="slow" src="{{ hero }}/s_b10.png" alt="" width="45" height="27" style="--x:-302px;top:96px;animation-delay:-8s">
+  <img class="slow" src="{{ hero }}/s_int.png" alt="" width="42" height="72" style="--x:-181px;top:20px;animation-delay:-0s">
+  <img class="slow" src="{{ hero }}/s_q2.png" alt="" width="123" height="27" style="--x:-99px;top:16px;animation-delay:-7s">
+  <img class="slow" src="{{ hero }}/s_b01.png" alt="" width="45" height="27" style="--x:591px;top:262px;animation-delay:-3s">
+  <img class="slow" src="{{ hero }}/s_b100.png" alt="" width="66" height="27" style="--x:-166px;top:192px;animation-delay:-10s">
+  <img class="slow" src="{{ hero }}/s_dmdt.png" alt="" width="111" height="84" style="--x:-82px;top:163px;animation-delay:-6s">
+  <img class="slow" src="{{ hero }}/s_ffl.png" alt="" width="96" height="87" style="--x:208px;top:114px;animation-delay:-2s">
+  <img class="slow" src="{{ hero }}/s_b0.png" alt="" width="21" height="27" style="--x:264px;top:236px;animation-delay:-9s">
+  <img class="sway" src="{{ hero }}/rna1.png" alt="" width="198" height="72" style="--x:345px;top:86px;animation-delay:-5s">
+  <img class="slow" src="{{ hero }}/s_pois.png" alt="" width="123" height="63" style="--x:515px;top:30px;animation-delay:-1s">
+  <img class="slow" src="{{ hero }}/s_q3.png" alt="" width="99" height="27" style="--x:404px;top:178px;animation-delay:-8s">
+  <img class="sway" src="{{ hero }}/dna3.png" alt="" width="156" height="228" style="--x:-718px;top:268px;animation-delay:-4s">
+  <img class="sway" src="{{ hero }}/rna2.png" alt="" width="105" height="96" style="--x:-396px;top:293px;animation-delay:-0s">
+  <img class="slow" src="{{ hero }}/s_mat.png" alt="" width="75" height="75" style="--x:-256px;top:306px;animation-delay:-7s">
+  <img class="slow" src="{{ hero }}/s_b1011.png" alt="" width="93" height="27" style="--x:-34px;top:346px;animation-delay:-3s">
+  <img class="slow" src="{{ hero }}/s_b1.png" alt="" width="24" height="27" style="--x:-585px;top:262px;animation-delay:-10s">
+  <img class="slow" src="{{ hero }}/s_b01.png" alt="" width="45" height="27" style="--x:-722px;top:24px;animation-delay:-6s">
+  <img class="slow" src="{{ hero }}/s_part.png" alt="" width="33" height="45" style="--x:-688px;top:73px;animation-delay:-2s">
+  <img class="slow" src="{{ hero }}/s_q3.png" alt="" width="99" height="27" style="--x:-1002px;top:44px;animation-delay:-9s">
+  <img class="slow" src="{{ hero }}/s_auto.png" alt="" width="57" height="54" style="--x:-806px;top:74px;animation-delay:-5s">
+  <img class="slow" src="{{ hero }}/s_b11010.png" alt="" width="114" height="27" style="--x:-951px;top:108px;animation-delay:-1s">
+  <img class="sway" src="{{ hero }}/dna1.png" alt="" width="300" height="174" style="--x:-1334px;top:-24px;animation-delay:-8s">
+  <img class="slow" src="{{ hero }}/s_b0.png" alt="" width="21" height="27" style="--x:-798px;top:410px;animation-delay:-4s">
+  <img class="slow" src="{{ hero }}/s_b1011.png" alt="" width="93" height="27" style="--x:-1074px;top:410px;animation-delay:-0s">
+  <img class="sway" src="{{ hero }}/rna3.png" alt="" width="291" height="108" style="--x:842px;top:223px;animation-delay:-7s">
+  <img class="slow" src="{{ hero }}/s_q4.png" alt="" width="123" height="27" style="--x:839px;top:180px;animation-delay:-3s">
+  <img class="slow" src="{{ hero }}/s_ffl.png" alt="" width="96" height="87" style="--x:1118px;top:58px;animation-delay:-10s">
+  <img class="slow" src="{{ hero }}/s_lam.png" alt="" width="39" height="48" style="--x:953px;top:134px;animation-delay:-6s">
+  <img class="slow" src="{{ hero }}/s_b10.png" alt="" width="45" height="27" style="--x:1193px;top:190px;animation-delay:-2s">
+  <img class="slow" src="{{ hero }}/s_b1.png" alt="" width="24" height="27" style="--x:760px;top:430px;animation-delay:-9s">
+</div>

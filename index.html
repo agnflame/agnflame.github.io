@@ -1,0 +1,30 @@
+---
+layout: default
+tab: home
+title: Home
+---
+{% include hero.html %}
+<div class="wrap welcome-wrap">
+  <div class="welcome">
+    <h1>{{ site.data.profile.greeting }}</h1>
+    <p>{{ site.data.profile.intro | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+    <div class="buttons">
+      <a class="button home" href="{{ '/research/' | relative_url }}">See my research</a>
+      <a class="button" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</div>
+<div class="wrap content cards">
+  <a class="card box" href="{{ '/research/' | relative_url }}">
+    <span class="card-picture research"><img src="{{ '/assets/img/art/cells.png' | relative_url }}" alt="" width="432" height="168"></span>
+    <span class="card-text"><strong>Research</strong> My research interests and projects.</span>
+  </a>
+  <a class="card box" href="{{ '/publications/' | relative_url }}">
+    <span class="card-picture publications"><img src="{{ '/assets/img/icons/publications.png' | relative_url }}" alt="" width="112" height="112"></span>
+    <span class="card-text"><strong>Publications</strong> My papers and collaborations.</span>
+  </a>
+  <a class="card box" href="{{ '/interests/' | relative_url }}">
+    <span class="card-picture interests"><img src="{{ '/assets/img/icons/interests.png' | relative_url }}" alt="" width="112" height="112"></span>
+    <span class="card-text"><strong>Interests</strong> My interests outside of research.</span>
+  </a>
+</div>

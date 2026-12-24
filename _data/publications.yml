@@ -1,0 +1,23 @@
+# The Publications page. To add one, copy a block (from the dash to "code") and change it.
+# Order: put the newest first. Entries with the same year are grouped under that year.
+# type is either paper (shows the blue book) or preprint (shows the loose sheet).
+# link and code are web addresses. Leave them as "" to hide them.
+
+intro: "My papers and preprints."
+
+list:
+  - title: "Transient power-law behaviour following induction distinguishes between competing models of stochastic gene expression"
+    authors: "**Nicoll, A. G.**, Szavits-Nossan, J., Evans, M. R. & Grima, R."
+    where: "Nature Communications, 16, 2833"
+    year: "2025"
+    type: paper
+    link: "https://www.nature.com/articles/s41467-025-58127-4"
+    code: "https://github.com/agnflame/PowerLaw"
+
+  - title: "Estimating the rate of sexual reproduction and the inbreeding rate in *Leishmania*"
+    authors: "**Nicoll, A. G.**, Kilford, H., Grace, C. A., Reis-Cunha, J. L., Jeffares, D. C. & Constable, G. W. A."
+    where: "bioRxiv, 2024.10.15.618469"
+    year: "2024"
+    type: preprint
+    link: "https://www.biorxiv.org/content/10.1101/2024.10.15.618469v1"
+    code: ""

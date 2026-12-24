@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.tab == "home" %}{{ site.title }}{% else %}{{ page.title }} | {{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ site.description | escape }}">
+  <link rel="icon" href="{{ '/assets/img/icons/favicon.png' | relative_url }}">
+  <link rel="preload" href="{{ '/assets/fonts/manrope.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  <script src="{{ '/assets/js/email.js' | relative_url }}" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <nav aria-label="Main">
+        {%- for tab in site.data.tabs %}
+        <a class="tab {{ tab.id }}" href="{{ tab.address | relative_url }}"{% if page.tab == tab.id %} aria-current="page"{% endif %}><img src="{{ '/assets/img/icons/' | append: tab.id | append: '.png' | relative_url }}" alt="" width="28" height="{% if tab.id == 'research' %}40{% else %}28{% endif %}">{{ tab.name }}</a>
+        {%- endfor %}
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+{{ content }}
+  </main>
+
+  {% assign me = site.data.profile -%}
+  <footer id="contact">
+    <div class="strip" aria-hidden="true"></div>
+    <div class="wrap">
+      <div>Contact:
+        {% if me.email_name != "" and me.email_domain != "" -%}
+        <span data-email-name="{{ me.email_name | escape }}" data-email-domain="{{ me.email_domain | escape }}">turn on JavaScript to see my email</span>
+        {%- else -%}
+        [your work email]
+        {%- endif %}
+      </div>
+      <div class="footer-links">
+        {%- for link in me.links %}
+        {% if link.address != "" %}<a href="{{ link.address | escape }}">{{ link.name }}</a>{% else %}<span>[{{ link.name }}]</span>{% endif %}
+        {%- endfor %}
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

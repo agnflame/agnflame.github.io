@@ -1,0 +1,178 @@
+/* Colours: change them here and they change everywhere. */
+:root {
+  --background: #f9fae8;
+  --panels: #f3e2ae;
+  --text: #061227;
+  --links: #2140a3;
+  --emphasis: #d52941;
+  --home: #448ad5;
+  --research: #1ab349;
+  --publications: #d52941;
+  --interests: #edbb34;
+  --cv: #961650;
+  --outline: 0 -4px 0 var(--text), 0 4px 0 var(--text), -4px 0 0 var(--text), 4px 0 0 var(--text);
+}
+
+/* Fonts */
+@font-face {
+  font-family: Manrope;
+  src: url(../fonts/manrope.woff2) format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face { /* accented letters beyond the basic set, such as ł and š */
+  font-family: Manrope;
+  src: url(../fonts/manrope-ext.woff2) format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Press Start 2P";
+  src: url(../fonts/press-start-2p.woff2) format("woff2");
+  font-display: swap;
+}
+
+/* Basics */
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; overflow-x: clip; background: var(--background); color: var(--text); font: 500 17px/1.55 Manrope, system-ui, sans-serif; }
+h1, h2, h3, p, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+h1, .site-name { font-family: "Press Start 2P", monospace; font-weight: 400; line-height: 1.35; }
+h2 { font-size: 24px; line-height: 1.3; font-weight: 700; }
+a { color: var(--links); }
+a:hover { color: var(--emphasis); }
+a:focus-visible { outline: 4px solid var(--emphasis); outline-offset: 4px; }
+img { image-rendering: pixelated; }
+main { flex: 1; }
+.wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.content { padding-top: 56px; padding-bottom: 72px; display: flex; flex-direction: column; gap: 36px; }
+.box { margin: 4px; background: var(--panels); box-shadow: var(--outline); }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 8px; top: 8px; z-index: 1; padding: 8px 12px; background: var(--background); }
+
+/* Section colours, used by tabs, banners, cards and buttons */
+.home { --section: var(--home); }
+.research { --section: var(--research); }
+.publications { --section: var(--publications); --section-text: var(--background); }
+.interests { --section: var(--interests); }
+.cv { --section: var(--cv); --section-text: var(--background); }
+
+/* Header and tabs */
+.site-header { border-bottom: 4px solid var(--text); }
+.site-header .wrap { padding-top: 16px; padding-bottom: 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; }
+.site-name, .site-name:hover { color: var(--text); text-decoration: none; font-size: 18px; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; }
+.tab, .tab:hover { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px; color: var(--text); font-weight: 700; line-height: 1; text-decoration: none; }
+.tab[aria-current] { background: var(--section); color: var(--section-text, var(--text)); box-shadow: var(--outline); }
+
+/* Buttons */
+.buttons { display: flex; flex-wrap: wrap; gap: 20px; padding: 4px; }
+.button, .button:hover { display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; background: var(--section, var(--background)); box-shadow: var(--outline); color: var(--text); font-weight: 700; text-decoration: none; }
+
+/* Home page */
+.welcome-wrap { position: relative; margin-top: -84px; }
+.welcome { margin: 8px; padding: clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 18px; background: var(--background); box-shadow: var(--outline), inset 0 0 0 4px var(--background), inset 0 0 0 8px var(--home); }
+.welcome h1 { font-size: clamp(22px, 4vw, 40px); }
+.welcome p { max-width: 62ch; font-size: 20px; line-height: 1.5; }
+.cards { display: flex; flex-flow: row wrap; gap: 28px; }
+.card, .card:hover { flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; color: var(--text); text-decoration: none; }
+.card-picture { height: 150px; overflow: hidden; display: flex; align-items: center; justify-content: center; background: var(--section); border-bottom: 4px solid var(--text); }
+.card-picture img { flex: none; }
+.card-text { padding: 18px 20px 22px; }
+.card-text strong { display: block; margin-bottom: 4px; font-size: 22px; line-height: 1.25; }
+
+/* Title banner on the other pages */
+.banner { background: var(--section); color: var(--section-text, var(--text)); border-bottom: 4px solid var(--text); }
+.banner .wrap { padding-top: 40px; padding-bottom: 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
+.banner-text { flex: 1 1 300px; min-width: 0; }
+.banner h1 { margin-bottom: 14px; font-size: clamp(20px, 3.4vw, 34px); }
+.banner p { max-width: 60ch; font-size: 19px; font-weight: 700; }
+.banner a, .banner a:hover { color: inherit; }
+
+/* Research */
+.theme { display: flex; flex-wrap: wrap; }
+.theme-picture { flex: 1 1 300px; min-width: 0; min-height: 200px; overflow: hidden; display: flex; align-items: center; justify-content: center; background: var(--text); }
+.theme-picture img { flex: none; }
+.theme-text { flex: 1.4 1 300px; min-width: 0; padding: 26px 28px; display: flex; flex-direction: column; gap: 8px; }
+
+/* Publications */
+.year { display: flex; flex-wrap: wrap; gap: 8px 40px; }
+.year h2 { flex: 0 0 130px; padding-top: 18px; }
+.year ul { flex: 1 1 280px; min-width: 0; }
+.year li { display: flex; align-items: flex-start; gap: 20px; padding: 18px 0; border-bottom: 4px dotted var(--text); }
+.year li img { flex: none; }
+.year li > div { min-width: 0; }
+.year h3 { font-size: 19px; line-height: 1.35; font-weight: 700; }
+.publication-links { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.publication-links a { font-weight: 700; text-underline-offset: 4px; }
+
+/* Interests */
+.interest { flex: 1 1 280px; min-width: 0; padding: 28px 24px; display: flex; flex-direction: column; gap: 14px; }
+.interest h2 { font-size: 22px; }
+.interest-picture { height: 64px; display: flex; align-items: flex-end; }
+
+/* CV */
+.cv-top { display: flex; flex-wrap: wrap; align-items: center; gap: 28px 40px; }
+.photo { width: 240px; height: 240px; flex: none; display: flex; align-items: center; justify-content: center; }
+.photo img { width: 100%; height: 100%; object-fit: cover; image-rendering: auto; }
+.cv-about { flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
+.cv-about p { max-width: 60ch; font-size: 19px; }
+.cv-about .button { margin: 4px; }
+.cv-lists { display: flex; flex-wrap: wrap; gap: 36px 48px; }
+.cv-lists section { flex: 1 1 400px; min-width: 0; }
+.cv-lists h2 { margin-bottom: 8px; }
+.cv-lists li { padding: 12px 0; border-top: 4px dotted var(--text); }
+
+/* Footer */
+footer { background: var(--text); color: var(--background); }
+footer .wrap { padding-top: 36px; padding-bottom: 44px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 40px; }
+footer a, footer a:hover { color: inherit; text-underline-offset: 4px; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 8px 28px; }
+.strip { height: 57px; background: url(../img/hero/strip.png) 0 0 / 2400px auto; image-rendering: pixelated; animation: drift 200s steps(800) infinite; }
+
+/* Hero: the moving banner on the home page. The pieces are listed in _includes/hero.html. */
+.hero { position: relative; height: 480px; overflow: hidden; }
+.hero > * { position: absolute; image-rendering: pixelated; }
+.hero > img { left: calc(50% + var(--x)); }
+.layer { inset: 0; }
+.water { background: url(../img/hero/bg.png) center 0 / 2400px auto; }
+.far { background: url(../img/hero/far.png) 0 0 / 2400px auto; animation: drift 110s steps(800) infinite; }
+.bubbles { background: url(../img/hero/bub.png) 0 0 / 1200px auto; animation: rise 26s steps(160) infinite; }
+
+/* The noisy simulation traces, which draw themselves, fade out and start again */
+.trace { left: 0; width: 100%; height: 222px; background-repeat: no-repeat; background-size: 2700px 222px; clip-path: inset(0 100% 0 0); animation: trace 24s steps(160) infinite; }
+.trace1 { top: -20px; background-image: url(../img/hero/tr1.png); animation-delay: -6s; }
+.trace2 { top: 95px; background-image: url(../img/hero/tr2.png); animation-delay: -1s; }
+.trace3 { top: 200px; background-image: url(../img/hero/tr3.png); animation-delay: -17s; }
+.trace4 { top: -10px; background-image: url(../img/hero/tr4.png); animation-delay: -18s; }
+.trace5 { top: 110px; background-image: url(../img/hero/tr5.png); animation-delay: -13s; }
+.trace6 { top: 190px; background-image: url(../img/hero/tr6.png); animation-delay: -5s; }
+
+/* Ways of moving: run = long DNA strands, slow = symbols, roam = proteins, sway = RNA and short DNA */
+.run1 { animation: run1 14s steps(73) infinite; }
+.run2 { animation: run2 58s steps(300) infinite; }
+.run3 { animation: run3 7s steps(30) infinite; }
+.slow { animation: float 11s steps(5) infinite; }
+.roam { animation: roam 17s steps(12) infinite; }
+.roam2 { animation: roam 21s steps(14) infinite reverse; }
+.roam3 { animation: float 9s steps(6) infinite reverse; }
+.sway { animation: sway 6s steps(8) infinite alternate; }
+
+@keyframes run1 { from { transform: translate(-109.5px, 24px); } to { transform: translate(109.5px, -24px); } }
+@keyframes run2 { from { transform: translate(-450px, -45px); } to { transform: translate(450px, 45px); } }
+@keyframes run3 { from { transform: translate(45px, -24px); } to { transform: translate(-45px, 24px); } }
+@keyframes drift { to { background-position: 2400px 0; } }
+@keyframes rise { to { background-position: 0 -480px; } }
+@keyframes float { 25% { transform: translate(9px, -12px); } 50% { transform: translate(15px, 3px); } 75% { transform: translate(-3px, 12px); } }
+@keyframes roam { 20% { transform: translate(42px, -15px); } 45% { transform: translate(66px, 18px); } 70% { transform: translate(-12px, 27px); } 85% { transform: translate(-36px, 6px); } }
+@keyframes sway { to { transform: translate(24px, -12px); } }
+@keyframes trace { 0% { clip-path: inset(0 100% 0 0); } 42%, 50% { clip-path: inset(0); } 72%, 100% { clip-path: inset(0 0 0 100%); } }
+
+/* Hold everything still for visitors whose device asks for less motion */
+@media (prefers-reduced-motion: reduce) {
+  .hero *, .strip { animation: none; }
+  .trace { clip-path: none; }
+  .trace4, .trace5, .trace6 { display: none; }
+}

@@ -1,0 +1,6 @@
+# Settings for the whole site. The words on the pages live in the _data folder.
+title: Andrew Nicoll
+description: "Andrew Nicoll's website: research, publications and interests."
+url: https://agnflame.github.io
+lang: en
+exclude: [README.md]

@@ -1,0 +1,36 @@
+---
+layout: section
+tab: publications
+title: Publications
+permalink: /publications/
+picture: /assets/img/icons/publications.png
+picture_width: 112
+picture_height: 112
+---
+{%- assign years = site.data.publications.list | group_by: "year" -%}
+{%- for year in years %}
+<section class="year">
+  <h2>{{ year.name }}</h2>
+  <ul>
+    {%- for item in year.items %}
+    <li>
+      <img src="{{ '/assets/img/icons/' | append: item.type | append: '.png' | relative_url }}" alt="" width="51" height="63">
+      <div>
+        <h3>{{ item.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</h3>
+        <div>{{ item.authors | markdownify | remove: "<p>" | remove: "</p>" | strip }}</div>
+        <div>{{ item.where }}</div>
+        <div class="publication-links">
+          <span>{% if item.type == "preprint" %}Preprint{% else %}Published paper{% endif %}</span>
+          {%- if item.link != "" %}
+          <a href="{{ item.link | escape }}" aria-label="Read: {{ item.title | markdownify | strip_html | strip | escape }}">Read</a>
+          {%- endif %}
+          {%- if item.code != "" %}
+          <a href="{{ item.code | escape }}" aria-label="Code: {{ item.title | markdownify | strip_html | strip | escape }}">Code</a>
+          {%- endif %}
+        </div>
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endfor %}
