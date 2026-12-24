@@ -1,0 +1,26 @@
+# The CV page.
+
+intro: "Current Position: Postdoctoral Research Associate, Department of Life Sciences, Imperial College London"
+about: "[bio]"
+
+# Upload your photo and your CV to the "files" folder, then put their exact file names here,
+# for example photo: "photo.jpg" and pdf: "cv.pdf". The photo is cropped to a square.
+# While pdf is "" the download button is hidden.
+photo: "photo.jpg"
+pdf: ""
+
+# Each section has a heading and a list of items. The detail line can be left out.
+sections:
+  - heading: "Experience"
+    items:
+      - title: "Postdoctoral Research Associate, Imperial College London"
+        detail: "Department of Life Sciences, 2026 to present"
+      - title: "Research Intern, Myria Biosciences"
+        detail: "Bayesian inference and statistical modelling of mass-spectrometry data, November 2025 to March 2026"
+
+  - heading: "Education"
+    items:
+      - title: "PhD in Quantitative Biology, Biochemistry and Biotechnology"
+        detail: "University of Edinburgh, 2022 to 2026 (minor thesis corrections pending). Supervisors: Prof. Ramon Grima, Prof. Guido Sanguinetti and Prof. Martin Evans"
+      - title: "Integrated Masters in Mathematics (MMath), First-Class Honours"
+        detail: "University of York, 2018 to 2022"

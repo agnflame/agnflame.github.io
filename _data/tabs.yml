@@ -1,0 +1,6 @@
+# The tabs at the top of every page, in order.
+- { id: home, name: Home, address: / }
+- { id: research, name: Research, address: /research/ }
+- { id: publications, name: Publications, address: /publications/ }
+- { id: interests, name: Interests, address: /interests/ }
+- { id: cv, name: CV, address: /cv/ }

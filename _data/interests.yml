@@ -1,0 +1,17 @@
+# The Interests page. Copy a block to add another interest.
+# Pictures are in assets/img/icons: brush.png and chest.png so far.
+
+intro: "[A friendly line about life outside research.]"
+
+list:
+  - title: "[Pixel art]"
+    text: "[What you like about it, or a piece you made.]"
+    picture: "brush.png"
+
+  - title: "[Another interest]"
+    text: "[A line about it.]"
+    picture: "chest.png"
+
+  - title: "[Another interest]"
+    text: "[A line about it.]"
+    picture: "chest.png"
