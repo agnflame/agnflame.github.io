@@ -4,8 +4,8 @@
 # Keep the "quote marks" around text. Leave something as "" if you don't have it yet.
 
 # Home page
-greeting: "Hi, I'm Andrew."
-intro: "[One or two sentences on who you are, where you work and the question your research tries to answer, written so anyone can follow it.]"
+greeting: "Hello, I'm Andrew."
+intro: "I'm a computational biology researcher based in the UK, interested in stochastic biological processes and dynamics."
 
 # Your email, in two halves (the parts before and after the @).
 # A small script joins them in the visitor's browser, which hides the address from simple spam bots.

@@ -1,7 +1,7 @@
 # The Interests page. Copy a block to add another interest.
 # Pictures are in assets/img/icons: running.png, travelling.png, history.png, brush.png and chest.png so far.
 
-intro: "[A friendly line about life outside research.]"
+intro: "Outside of research I enjoy parkrunning, travelling across the UK and the world, and learning about history."
 
 list:
   - title: "Travelling"
