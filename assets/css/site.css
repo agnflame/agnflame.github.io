@@ -94,15 +94,12 @@ nav { display: flex; flex-wrap: wrap; gap: 8px; }
 .banner a, .banner a:hover { color: inherit; }
 
 /* Research */
-.theme { display: grid; grid-template-columns: 492px minmax(0, 1fr); }
-.theme-picture { position: relative; min-height: 276px; background: var(--text); }
-.theme-picture img { position: absolute; width: 100%; height: 100%; object-fit: cover; }
+.theme { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+.theme-picture { display: block; position: relative; background: var(--text); }
+.theme-picture::before { content: ""; display: block; padding-top: 56%; } /* the least height; it grows to match longer text */
+.theme-picture img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .theme-text { padding: 26px 28px; display: flex; flex-direction: column; gap: 8px; }
-@media (max-width: 1000px) { /* picture above the text in narrower windows */
-  .theme { grid-template-columns: minmax(0, 1fr); }
-  .theme-picture { min-height: 0; aspect-ratio: 164 / 82; }
-}
-@media (max-width: 600px) { .theme-picture { aspect-ratio: 164 / 92; } }
+@media (max-width: 600px) { .theme { grid-template-columns: minmax(0, 1fr); } } /* picture above the text on phones */
 
 /* Publications */
 .year { display: flex; flex-wrap: wrap; gap: 8px 40px; }
