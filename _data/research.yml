@@ -6,17 +6,17 @@ intro: "I study the stochastic dynamics of cellular and molecular systems, parti
 
 themes:
   - title: "Stochastic Modelling of Transcription"
-    text: "[Description]"
+    text: "The molecular processes governing transcription, including transcription factor binding, chromatin remodelling and other biochemical reactions, are inherently stochastic. I develop and apply mechanistic stochastic models to describe these processes and fit them to experimental data to infer kinetic parameters and identify underlying mechanisms, advancing our understanding of gene expression dynamics and variability."
     picture: "transcription.png"
     picture_description: "Pixel art of proteins bound to DNA, and a polymerase that has unwound part of it and is making a strand of RNA"
 
   - title: "Artificial Intelligence x Biological Dynamics"
-    text: "[Description]"
+    text: "Advances in AI have improved our understanding of how cells use regulatory information to shape genome-wide gene expression. I am interested in applying these models and integrating them alongside mechanistic models and single-cell data to predict gene expression and infer biochemical dynamics."
     picture: "dynamics.png"
     picture_still: "dynamics-still.png"
     picture_description: "Pixel art of DNA, letters and a chain of amino acids going into a neural network, with noisy trajectories, a distribution, RNA and proteins coming out"
 
   - title: "Cellular Dynamics and Behaviour"
-    text: "[Description]"
+    text: "Cells interact with each other to form tissue layers, complex structures, and spatial patterns. I use agent-based models of cell populations to understand spatial and temporal dynamics that give rise to these collective behaviours, combining Bayesian inference with experimental microscopy data to do so."
     picture: "cells.png"
     picture_description: "Pixel art of tightly packed cells"
