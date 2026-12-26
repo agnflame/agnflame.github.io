@@ -1,23 +1,22 @@
 # The Research page. Each theme starts with a dash; copy a whole block to add another.
-# Pictures are in assets/img/art: cells.png, pattern.png, network.png.
+# Pictures are in assets/img/art: transcription.png, dynamics.png, cells.png, pattern.png, network.png.
+# picture_still is only needed for a moving picture: it is shown to visitors who ask for less motion.
 
-intro: "[One sentence that ties your research together.]"
+intro: "I study the stochastic dynamics of cellular and molecular systems, particularly to understand how biological variability arises and influences cellular behaviour, using mathematical and machine-learning models."
 
 themes:
-  - title: "[Research theme one]"
-    text: "[Two or three plain-English sentences: the question, how you tackle it, and what you have found.]"
-    methods: "[method], [method]"
+  - title: "Stochastic Modelling of Transcription"
+    text: "The molecular processes governing transcription, including transcription factor binding, chromatin remodelling and other biochemical reactions, are inherently stochastic. I develop and apply mechanistic stochastic models to describe these processes and fit them to experimental data to infer kinetic parameters and identify underlying mechanisms, advancing our understanding of gene expression dynamics and variability."
+    picture: "transcription.png"
+    picture_description: "Pixel art of proteins bound to DNA, and a polymerase that has unwound part of it and is making a strand of RNA"
+
+  - title: "Artificial Intelligence x Biological Dynamics"
+    text: "Advances in AI have improved our understanding of how cells use regulatory information to shape genome-wide gene expression. I am interested in applying these models and integrating them alongside mechanistic models and single-cell data to predict gene expression and infer biochemical dynamics."
+    picture: "dynamics.png"
+    picture_still: "dynamics-still.png"
+    picture_description: "Pixel art of DNA, letters and a chain of amino acids going into a neural network, with noisy trajectories, a distribution, RNA and proteins coming out"
+
+  - title: "Cellular Dynamics and Behaviour"
+    text: "Cells interact with each other to form tissue layers, complex structures, and spatial patterns. I use agent-based models of cell populations to understand spatial and temporal dynamics that give rise to these collective behaviours, combining Bayesian inference with experimental microscopy data to do so."
     picture: "cells.png"
     picture_description: "Pixel art of tightly packed cells"
-
-  - title: "[Research theme two]"
-    text: "[Two or three plain-English sentences: the question, how you tackle it, and what you have found.]"
-    methods: "[method], [method]"
-    picture: "pattern.png"
-    picture_description: "Pixel art of a maze-like reaction-diffusion pattern"
-
-  - title: "[Research theme three]"
-    text: "[Two or three plain-English sentences: the question, how you tackle it, and what you have found.]"
-    methods: "[method], [method]"
-    picture: "network.png"
-    picture_description: "Pixel art of a network of connected points on a grid"

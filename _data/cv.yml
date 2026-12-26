@@ -1,7 +1,7 @@
 # The CV page.
 
 intro: "Current Position: Postdoctoral Research Associate, Department of Life Sciences, Imperial College London"
-about: "[bio]"
+about: "I am a computational biologist currently researching agent-based models of cell competition and tissue mechanics at Imperial College London. I completed my PhD in Quantitative Biology at the University of Edinburgh in 2026, researching stochastic models of gene transcription."
 
 # Upload your photo and your CV to the "files" folder, then put their exact file names here,
 # for example photo: "photo.jpg" and pdf: "cv.pdf". The photo is cropped to a square.
@@ -21,6 +21,6 @@ sections:
   - heading: "Education"
     items:
       - title: "PhD in Quantitative Biology, Biochemistry and Biotechnology"
-        detail: "University of Edinburgh, 2022 to 2026 (minor thesis corrections pending). Supervisors: Prof. Ramon Grima, Prof. Guido Sanguinetti and Prof. Martin Evans"
+        detail: "University of Edinburgh, School of Biological Sciences, 2022 to 2026 (minor thesis corrections pending). Supervisors: Prof. Ramon Grima (Edinburgh, now Stony Brook University), Prof. Guido Sanguinetti (SISSA) and Prof. Martin Evans (Edinburgh)"
       - title: "Integrated Masters in Mathematics (MMath), First-Class Honours"
-        detail: "University of York, 2018 to 2022"
+        detail: "University of York, Department of Mathematics, 2018 to 2022"
