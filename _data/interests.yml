@@ -4,13 +4,13 @@
 intro: "[A friendly line about life outside research.]"
 
 list:
-  - title: "Running"
-    text: "I enjoy taking part in parkrun, weekly 5km runs in parks and green spaces across different countries."
-    picture: "running.png"
-
   - title: "Travelling"
     text: "I love to explore both cities and the wilderness, particularly the Scottish Highlands, national parks in the USA, and my recent trips to California, Vancouver, Italy, Japan, and South Korea."
     picture: "travelling.png"
+
+  - title: "Running"
+    text: "I enjoy taking part in parkrun, weekly 5km runs in parks and green spaces across different countries."
+    picture: "running.png"
 
   - title: "History"
     text: "I like visiting historical sites and learning about local history."
