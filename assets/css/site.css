@@ -113,7 +113,7 @@ nav { display: flex; flex-wrap: wrap; gap: 8px; }
 /* Interests */
 .interest { padding: 28px clamp(14px, 2vw, 24px); display: flex; flex-direction: column; gap: 14px; }
 .interest h2 { font-size: 22px; }
-.interest-picture { height: 64px; display: flex; align-items: flex-end; }
+.interest-picture { height: 80px; display: flex; align-items: flex-end; }
 
 /* CV */
 .cv-top { display: flex; flex-wrap: wrap; align-items: center; gap: 28px 40px; }
