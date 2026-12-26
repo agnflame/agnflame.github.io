@@ -1,17 +1,17 @@
 # The Interests page. Copy a block to add another interest.
-# Pictures are in assets/img/icons: brush.png and chest.png so far.
+# Pictures are in assets/img/icons: running.png, travelling.png, history.png, brush.png and chest.png so far.
 
 intro: "[A friendly line about life outside research.]"
 
 list:
-  - title: "[Pixel art]"
-    text: "[What you like about it, or a piece you made.]"
-    picture: "brush.png"
+  - title: "Running"
+    text: "I enjoy taking part in parkrun, weekly 5km runs in parks and green spaces across different countries."
+    picture: "running.png"
 
-  - title: "[Another interest]"
-    text: "[A line about it.]"
-    picture: "chest.png"
+  - title: "Travelling"
+    text: "I love to explore both cities and the wilderness, particularly the Scottish Highlands, national parks in the USA, and my recent trips to California, Vancouver, Italy, Japan, and South Korea."
+    picture: "travelling.png"
 
-  - title: "[Another interest]"
-    text: "[A line about it.]"
-    picture: "chest.png"
+  - title: "History"
+    text: "I like visiting historical sites and learning about local history."
+    picture: "history.png"
