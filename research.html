@@ -18,7 +18,6 @@ picture_height: 136
   <div class="theme-text">
     <h2>{{ theme.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</h2>
     <p>{{ theme.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
-    <p>Methods: {{ theme.methods }}</p>
   </div>
 </article>
 {%- endfor %}
