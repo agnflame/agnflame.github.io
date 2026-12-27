@@ -7,7 +7,7 @@ about: "I am a computational biologist currently researching agent-based models 
 # for example photo: "photo.jpg" and pdf: "cv.pdf". The photo is cropped to a square.
 # While pdf is "" the download button is hidden.
 photo: "photo.jpg"
-pdf: ""
+pdf: "Andrew_Nicoll_CV.pdf"
 
 # Each section has a heading and a list of items. The detail line can be left out.
 sections:
